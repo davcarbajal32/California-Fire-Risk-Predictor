@@ -1,4 +1,5 @@
 California Fire Risk Predictor
+
 A machine learning model that predicts daily wildfire risk in California using historical weather and fire data from NOAA and CAL FIRE. Designed with cost-sensitive learning to minimize missed fire predictions.
 Results
 
